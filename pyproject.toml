@@ -18,7 +18,7 @@ python-dotenv = "^1.0.1"
 requests = "^2.32.3"
 pyTelegramBotAPI = "^4.24.0" # The telebot package to control telegram bots
 # @see versions: https://github.com/yt-dlp/yt-dlp/releases
-yt-dlp = "^2026.08.19" # The video/audio dowload library, 2026.06.04
+yt-dlp = "^2026.11.23" # The video/audio dowload library, 2026.06.04
 # Run `poetry update && poetry run export_requirements` locally and then `pip install -r requirements.txt` on the server to update and prepare dependencies
 # yt-dlp = "^2025.10.22" # The video/audio dowload library
 concurrent-log-handler = "^0.9.25" # Write logs to a reotating files
@@ -57,7 +57,10 @@ line-length = 120
 line-length = 120
 # TODO!
 
-# There may be required to temporarily disabled this section in favor of VSCode debugging
+# There may be required to temporarily disable this section in favor of VSCode debugging
+# Poetry examples:
+# `poetry lock`
+# `poetry run export_requirements`
 [tool.poetry.scripts]
 check_all = "poetry_scripts:check_all"
 lint = "poetry_scripts:lint"

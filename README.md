@@ -11,7 +11,7 @@
 
 ## Build info (auto-generated)
 
-- Project info: v.0.2.3 / 2026.09.04 21:30:08 +0300
+- Project info: v.0.2.3 / 2026.12.05 13:22:21 +0300
 
 ## Key User Features
 
